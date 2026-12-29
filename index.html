@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gabe Stays Inside</title>
+<meta name="claude:search" content="A silly clicker survival game. You play Gabe, a goober who never leaves the house, gaming, snacking, posting and napping while keeping his meters up and dodging Mom. Cartoon bedroom look.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2220%22%20fill%3D%22%235b4a8a%22/%3E%0A%3Cpath%20d%3D%22M12%20100Q16%2070%2050%2070T88%20100Z%22%20fill%3D%22%233f7d5a%22/%3E%0A%3Cellipse%20cx%3D%2250%22%20cy%3D%2248%22%20rx%3D%2228%22%20ry%3D%2231%22%20fill%3D%22%23f2c29b%22/%3E%0A%3Cpath%20d%3D%22M22%2042Q18%2014%2046%2015Q52%206%2060%2016Q82%2017%2078%2044Q68%2027%2056%2031L50%2024L44%2032Q30%2027%2022%2042Z%22%20fill%3D%22%23f5d451%22/%3E%0A%3Cg%20fill%3D%22none%22%20stroke%3D%22%231d1a26%22%20stroke-width%3D%223%22%3E%3Crect%20x%3D%2230%22%20y%3D%2241%22%20width%3D%2217%22%20height%3D%2213%22%20rx%3D%224%22/%3E%3Crect%20x%3D%2253%22%20y%3D%2241%22%20width%3D%2217%22%20height%3D%2213%22%20rx%3D%224%22/%3E%3Cpath%20d%3D%22M47%2046h6M43%2066q8%205%2015-2%22/%3E%3C/g%3E%0A%3Cg%20fill%3D%22%231d1a26%22%3E%3Ccircle%20cx%3D%2239%22%20cy%3D%2249%22%20r%3D%222.5%22/%3E%3Ccircle%20cx%3D%2261%22%20cy%3D%2249%22%20r%3D%222.5%22/%3E%3C/g%3E%0A%3Cg%20fill%3D%22%23a57a55%22%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2273%22%20r%3D%221%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2275%22%20r%3D%221%22/%3E%3Ccircle%20cx%3D%2258%22%20cy%3D%2273%22%20r%3D%221%22/%3E%3C/g%3E%0A%3Cg%20fill%3D%22%23e8892b%22%3E%3Ccircle%20cx%3D%2263%22%20cy%3D%2266%22%20r%3D%222%22/%3E%3Ccircle%20cx%3D%2267%22%20cy%3D%2263%22%20r%3D%221.3%22/%3E%3C/g%3E%0A%3C/svg%3E%0A">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+body{margin:0;background:#261f3d;color:#f4efff;font:16px/1.4 "Trebuchet MS",sans-serif}
+main{max-width:520px;margin:auto;padding:12px}
+h1{margin:4px 0;font-size:1.6rem;color:#ffb347}
+#room{position:relative;height:230px;border:4px solid #120e22;border-radius:12px;overflow:hidden;background:linear-gradient(#4b3d75 68%,#6e4b35 68%)}
+#room span{position:absolute;font-size:44px}
+#gabe{position:absolute;width:110px;bottom:22px;left:40%;transition:left .5s}
+#say{position:absolute;top:8px;left:8px;right:8px;background:#fff;color:#1d1a26;border-radius:10px;padding:6px 10px}
+.m{display:grid;grid-template-columns:80px 1fr;align-items:center;margin:6px 0}
+.bar{height:14px;background:#120e22;border-radius:7px;overflow:hidden}
+.bar i{display:block;height:100%;transition:width .3s}
+#btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+button{font:inherit;font-weight:bold;padding:12px;border:0;border-bottom:4px solid #a8651c;border-radius:10px;background:#ffb347;color:#1d1a26;cursor:pointer}
+button:active{transform:translateY(2px)}button:focus-visible{outline:3px solid #fff}
+</style></head><body><main>
+<h1>Gabe Stays Inside</h1>
+<div id="top"></div>
+<div id="room"><span style="left:6%;bottom:40px">🖥️</span><span style="right:6%;bottom:30px">🛏️</span><span style="right:30%;top:60px">🪟</span><span style="left:28%;bottom:4px;font-size:28px">🍕</span>
+<div id="gabe"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%">
+<rect width="100" height="100" rx="20" fill="#5b4a8a"/>
+<path d="M12 100Q16 70 50 70T88 100Z" fill="#3f7d5a"/>
+<ellipse cx="50" cy="48" rx="28" ry="31" fill="#f2c29b"/>
+<path d="M22 42Q18 14 46 15Q52 6 60 16Q82 17 78 44Q68 27 56 31L50 24L44 32Q30 27 22 42Z" fill="#f5d451"/>
+<g fill="none" stroke="#1d1a26" stroke-width="3"><rect x="30" y="41" width="17" height="13" rx="4"/><rect x="53" y="41" width="17" height="13" rx="4"/><path d="M47 46h6M43 66q8 5 15-2"/></g>
+<g fill="#1d1a26"><circle cx="39" cy="49" r="2.5"/><circle cx="61" cy="49" r="2.5"/></g>
+<g fill="#a57a55"><circle cx="42" cy="73" r="1"/><circle cx="50" cy="75" r="1"/><circle cx="58" cy="73" r="1"/></g>
+<g fill="#e8892b"><circle cx="63" cy="66" r="2"/><circle cx="67" cy="63" r="1.3"/></g>
+</svg>
+</div><div id="say"></div></div>
+<div id="meters"></div><div id="btns"></div>
+</main><script>
+const names={Snacks:"#ff8a5c",Energy:"#7be0ff",Vibes:"#c99bff",Stink:"#9ccc4a"};
+let s,day,clout,over,timer,best=0;
+try{best=+localStorage.getItem("gabeBest")||0}catch(e){}
+const acts=[
+["Game all night",{Vibes:22,Energy:-16,Snacks:-8,Stink:6},2,5,["\"Lag. Literally lag.\"","Gabe has carried zero teammates.","\"One more match.\" (lie)"]],
+["Microwave pizza rolls",{Snacks:28,Stink:4},0,28,["Lava outside, ice inside.","Gabe calls this cooking."]],
+["Post a hot take",{Vibes:10,Energy:-6,Snacks:-4},8,6,["\"Cereal is soup.\" 3 likes.","Gabe typed \"ratio\" and got ratioed.","Someone agreed. Suspicious."]],
+["Nap in the hoodie",{Energy:30,Snacks:-10,Stink:8},0,75,["Drool achieved.","He woke up unsure what year it is."]],
+["Chug Goblin Fuel",{Energy:18,Vibes:6,Stink:5},1,30,["It tastes like blue.","His eyelid is doing parkour."]],
+["Shower (ugh)",{Stink:-55,Vibes:-10,Energy:-5},0,50,["Gabe fought the water and won.","He used 3-in-1. On everything."]]];
+const $=id=>document.getElementById(id);
+function start(){s={Snacks:70,Energy:70,Vibes:70,Stink:10};day=1;clout=0;over=false;say("Gabe is home. Gabe is always home. Keep him going. Don't let the Stink max out.");draw();clearInterval(timer);timer=setInterval(tick,1500)}
+function say(t){$("say").textContent=t}
+function clamp(){for(const k in s)s[k]=Math.max(0,Math.min(100,s[k]))}
+function tick(){if(over||document.hidden)return;const h=1+day*.15;s.Snacks-=2*h;s.Energy-=1.6*h;s.Vibes-=2*h;s.Stink+=1.5*h;day+=.1;
+if(Math.random()<.06){const mom=s.Stink>50;s.Vibes+=mom?-12:10;s.Snacks+=mom?0:15;say(mom?"MOM: \"It smells like a gym sock in here.\"":"Mom left a sandwich by the door. Legend.")}check();draw()}
+function act(i){if(over)return;const a=acts[i];for(const k in a[1])s[k]+=a[1][k];clout+=a[2];$("gabe").style.left=a[3]+"%";say(a[4][Math.random()*a[4].length|0]);check();draw()}
+function check(){clamp();const why=s.Snacks<=0?"ran out of snacks and had to go to the store":s.Energy<=0?"passed out on the keyboard":s.Vibes<=0?"got so bored he went outside":s.Stink>=100?"got evicted to the backyard by Mom for reeking":"";
+if(why){over=true;const d=Math.floor(day);if(d>best){best=d;try{localStorage.setItem("gabeBest",d)}catch(e){}}say("Game over: Gabe "+why+". He lasted to day "+d+".")}}
+function draw(){$("top").textContent="Day "+Math.floor(day)+", clout "+clout+", best day "+best;
+$("meters").innerHTML=Object.keys(s).map(k=>`<div class="m">${k}<div class="bar"><i style="width:${s[k]}%;background:${names[k]}"></i></div></div>`).join("");
+$("again").hidden=!over}
+acts.forEach((a,i)=>{const b=document.createElement("button");b.textContent=a[0];b.onclick=()=>act(i);$("btns").append(b)});
+const r=document.createElement("button");r.id="again";r.textContent="Play again";r.onclick=start;r.style.gridColumn="1/-1";$("btns").append(r);
+start();
+</script></body></html>
